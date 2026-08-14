@@ -1,0 +1,3 @@
+Mis Metas
+1. Dominar Termux
+2. Aprender Python
